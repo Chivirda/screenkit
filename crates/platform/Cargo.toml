@@ -1,0 +1,11 @@
+[package]
+name = "screenkit-platform"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+directories.workspace = true
+screenkit-core = { path = "../core" }
+tracing.workspace = true

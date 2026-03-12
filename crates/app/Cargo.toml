@@ -1,0 +1,15 @@
+[package]
+name = "screenkit-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+eframe.workspace = true
+egui.workspace = true
+screenkit-core = { path = "../core" }
+screenkit-platform = { path = "../platform" }
+tracing.workspace = true
+tracing-subscriber.workspace = true
