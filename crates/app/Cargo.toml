@@ -9,6 +9,8 @@ authors.workspace = true
 anyhow.workspace = true
 eframe.workspace = true
 egui.workspace = true
+image.workspace = true
+rfd.workspace = true
 screenkit-core = { path = "../core" }
 screenkit-platform = { path = "../platform" }
 tracing.workspace = true

@@ -6,6 +6,12 @@ license.workspace = true
 authors.workspace = true
 
 [dependencies]
+anyhow.workspace = true
+ashpd.workspace = true
 directories.workspace = true
+image.workspace = true
+pollster.workspace = true
+screenshots.workspace = true
 screenkit-core = { path = "../core" }
 tracing.workspace = true
+url.workspace = true
